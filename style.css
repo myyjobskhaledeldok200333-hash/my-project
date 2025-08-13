@@ -1,0 +1,427 @@
+
+body {
+    margin: 0px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+.header {
+    background-color: rgb(30, 3, 72);
+    display: flex;
+    flex-wrap: wrap;
+    flex-grow: 1;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.logo {
+    max-width: 140px;
+    width: 50%;
+    border-radius: 50px;
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.header-links a {
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    padding: 0 10px;
+    margin: 60px;
+    text-decoration: none;
+
+}
+
+.header-links a:hover {
+    background-color: rgb(42, 212, 34);
+    background-size: cover;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    padding: 0 10px;
+}
+
+.header-links button {
+    background-color: rgb(219, 127, 255);
+    color: white;
+    padding: 5 15px;
+    border: none;
+    border-radius: 50px;
+}
+
+.header-links button:hover {
+    background-color: red;
+}
+
+
+.landing-page {
+    background-image: url('images/download.jpeg');
+    display: flex;
+    background-position: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18.5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 60px;
+    color: #38ff01;
+    /* bright green */
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+    animation: fadeInUp 1.5s ease forwards;
+    min-height: 500px;
+    height: 100%;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.landing-page p {
+    align-items: start;
+    padding-right: 400px;
+}
+
+.landing-page-search input {
+    justify-content: center;
+    width: 100%;
+    /* Makes input fill container */
+    padding: 20px 2.5px;
+    /* Bigger input padding */
+    border-radius: 50px;
+    margin-top: -40px;
+    border: none;
+    font-size: 16px;
+    box-sizing: border-box;
+    /* Includes padding in width */
+    outline: none;
+}
+
+.landing-page-search button {
+    justify-content: center;
+    position: absolute;
+    /* Position inside container */
+    right: 360px;
+    margin-top: 12px;
+    transform: translateY(-50%);
+    border-radius: 50px;
+    background-color: rgb(42, 212, 34);
+    color: white;
+    border: none;
+    padding: 20px 200px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.landing-page-search button:hover {
+    background-color: rgb(52, 122, 41);
+}
+
+.image img {
+    width: 300px;
+    border-radius: 20px;
+    height: 500px;
+}
+
+.arrow {
+    font-size: 48px;
+    font-weight: bold;
+    color: #26931c;
+    animation: bounceRight 1s infinite;
+    display: inline-block;
+    padding-left: 30px;
+}
+
+
+
+@keyframes bounceRight {
+    0% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateX(10px);
+        opacity: 0.6;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+.game-grid {
+    display: flex;
+    justify-content: space-evenly;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+    animation: fadeIn 1s ease-in;
+}
+
+.game-card {
+    width: 250px;
+    background-color: #1c1c1c;
+    color: white;
+    border-radius: 15px;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+.game-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+.game-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.game-card h2 {
+    font-size: 20px;
+    margin: 10px 0 5px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.game-card .price {
+    display: none;
+    color: #1dae10;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.game-card:hover .price {
+    display: block;
+}
+
+.game-card h2 {
+    transition: opacity 0.3s;
+}
+
+.game-card:hover h2 {
+    opacity: 0.2;
+    /* Optional: fade title */
+}
+
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.custom-card img {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    transition: transform 0.3s;
+}
+
+.custom-card:hover img {
+    padding-bottom: 10px;
+    transform: scale(1.1);
+}
+
+.custom-card .price {
+    display: none;
+    color: #1dae10;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+.custom-card:hover .price {
+    display: block;
+}
+
+.custom-card h2 {
+    margin: 10px 0 5px;
+    font-family: 'Roboto', sans-serif;
+    transition: opacity 0.3s;
+}
+
+.custom-card:hover h2 {
+    opacity: 0.5;
+}
+
+
+.buy-button {
+    background-color: #1dae10;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 255, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.buy-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 255, 0, 0.6);
+    background-color: #146b0c;
+}
+
+.buy-button:active {
+    transform: scale(0.95);
+    box-shadow: 0 3px 10px rgba(0, 255, 0, 0.3);
+}
+
+.buy-button {
+    background-color: #1dae10;
+    color: white;
+    border: none;
+    padding: 5px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s, box-shadow 0.3s;
+}
+
+.buy-button:hover {
+    background-color: #146b0c;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.4);
+}
+
+
+form label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color: white;
+}
+
+form input,
+form textarea {
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+form button.buy-button {
+    width: 100%;
+    font-size: 18px;
+}
+
+
+.green-text {
+    color: rgb(2, 247, 2);
+}
+
+.hidden-content {
+    overflow: hidden;
+    transition: max-height 0.6s ease;
+    max-height: 0;
+    margin-top: 60px;   
+}
+
+
+.hidden-content.show {
+    overflow: visible;
+    justify-content: space-evenly;
+    max-height: 2000px;
+    margin-top: 100px;
+}
+
+
+.toggle-buttons {
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px;
+    margin: 20px 0;
+}
+
+.toggle-buttons button {
+    padding: 20px 30px;
+    font-size: 16px;
+    background-color: #1aff00;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.toggle-buttons button:hover {
+    background-color: #444;
+}
+
+.parent {
+    background: gold;
+    padding: 10px;
+    display: flex;
+    flex-flow:row wrap;
+    justify-content: start;
+}
+
+.parent div {
+    padding: 10px;
+    margin: 10px;
+}
+
+.item1 {
+    background-color: #1aff00;
+}
+
+
+
+
+.item2 {
+    background-color: #ea00ff;
+}
+
+
+
+
+.item3 {
+    background-color: #00d5ff;
+}
+
+
+
+.item4 {
+    background-color: #ff8c00;
+}
+
